@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>彩色方塊射擊遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>彩色方塊射擊遊戲</h1>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="480" height="640"></canvas>
+        <div id="start-screen">
+            <h2>選擇難度</h2>
+            <p><strong>規則與操作:</strong></p>
+            <ul>
+                <li>移動: 左右方向鍵</li>
+                <li>射擊: 空白鍵</li>
+                <li>切換子彈顏色: Shift 鍵</li>
+                <li>目標: 使用同色子彈消除同色方塊</li>
+                <li>生命值: 3 點，每次碰到方塊 -1，歸零遊戲結束</li>
+                <li>困難模式: 子彈擊中不同色方塊，分數 -2</li>
+            </ul>
+            <button id="easy-btn">基礎</button>
+            <button id="hard-btn">困難</button>
+        </div>
+        <div id="game-over-screen" class="hidden">
+            <h2>遊戲結束！</h2>
+            <p>你的分數：<span id="final-score">0</span></p>
+            <button id="restart-btn">重新開始</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
